@@ -60,7 +60,7 @@ export default function App() {
 
   return (
     <SafeAreaView style={styles.root}>
-      <StatusBar barStyle="dark-content" backgroundColor="#F4F6F9" />
+      <StatusBar barStyle="dark-content" />
       <FlatList
         data={pages}
         keyExtractor={(_, index) => index.toString()}
